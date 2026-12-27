@@ -9,10 +9,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Include="C:\Users\TURAN\Desktop\beyaz esya.cs" Link="beyaz esya.cs" />
-  </ItemGroup>
-
-  <ItemGroup>
     <PackageReference Include="MySqlConnector" Version="2.6.2" />
   </ItemGroup>
 
